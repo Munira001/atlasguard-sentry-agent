@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AtlasGuard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FAF9F6; --surface:#FFFFFF; --ink:#161615; --muted:#5E5B55; --border:#E6E2DA; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--ink); font-family:'Inter',-apple-system,sans-serif; line-height:1.68; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:740px; margin:0 auto; padding:56px 24px 96px; }
+    .back { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--muted); text-decoration:none; margin-bottom:32px; }
+    .back:hover { color:var(--ink); }
+    h1 { font-family:'Instrument Serif',Georgia,serif; font-size:44px; font-weight:400; letter-spacing:-0.02em; margin-bottom:8px; }
+    .meta { font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); margin-bottom:36px; padding-bottom:20px; border-bottom:1px solid var(--border); }
+    h2 { font-size:16px; font-weight:600; margin:28px 0 8px; letter-spacing:-0.01em; }
+    p, li { font-size:14.5px; color:#35332F; margin-bottom:10px; }
+    ul { padding-left:20px; margin-bottom:14px; }
+    a { color:var(--ink); text-underline-offset:3px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← Back to AtlasGuard Workbench</a>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: December 24, 2026 · AtlasGuard Security Triage Demo</div>
+
+    <h2>1. What Data Is Processed</h2>
+    <p>When you run a trace in AtlasGuard, the selected incident fixture (or optional custom prompt text) is sent to the configured LLM inference provider to generate tool calls and a security triage report.</p>
+
+    <h2>2. Sentry Agent Tracing Telemetry</h2>
+    <p>To demonstrate real AI observability, AtlasGuard transmits span metadata to Sentry (<code>gen_ai.invoke_agent</code>, <code>gen_ai.chat</code>, <code>gen_ai.execute_tool</code>, token usage counts, latency, tool errors, and synthetic conversation IDs). Because prompt and tool inputs are recorded in Sentry spans for debugging, <strong>do not enter confidential secrets, API keys, or personal data</strong> into custom prompts.</p>
+
+    <h2>3. Cookies &amp; Tracking</h2>
+    <p>AtlasGuard does not set advertising cookies, third-party analytics trackers, or require user accounts to run demos.</p>
+
+    <h2>4. Data Retention</h2>
+    <p>AtlasGuard does not store user prompts in a persistent database. Telemetry spans sent to Sentry are retained according to the project's Sentry retention schedule (default 30–90 days on the Developer plan).</p>
+
+    <h2>5. Related Documents</h2>
+    <p>Please also review our <a href="/terms">Terms of Service</a> before using custom prompt testing.</p>
+  </div>
+</body>
+</html>
